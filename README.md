@@ -1,47 +1,43 @@
 # Emanuele Giordano
 
-**AI Automation & Product Builder · Lelystad, Netherlands**
+**AI-Assisted Product Builder · Automation · Applied AI · Lelystad, Netherlands**
 
-I turn operational pain into practical software. My background in production lines and commercial kitchens taught me to start with the real workflow, build the smallest useful system, and verify it with visible evidence.
+I build practical software around real operational problems. My path started in hands-on operations and production; today I use software, automation and AI to turn workflows into products people can actually open, test and use.
 
-Italian · English · Dutch · Spanish — I can be the only technical person in the room with a non-technical client, in four languages.
+🌍 **Open to remote roles across the EU and hybrid roles in the Netherlands.**
 
----
+## Live products
 
-## Open these — they are live
-
-| | What it is | |
+| Product | What it proves | Live |
 |---|---|---|
-| **NEXUS Gym** | Training app: workout logging, progression, 3 languages, PWA + Android/iOS via Capacitor, Stripe billing, CI pipeline. | [open](https://nexus-gym-app.vercel.app) |
-| **Toms Beach — Event Menu** | Trilingual QR menu (EN / IT / NL) built for a beach restaurant, printed table cards included. | [open](https://williemchef-toms-beach-gnagnoragno.netlify.app/) |
-| **ThothLingo** | Language learning: 5 languages, 125 exercises, voice tutor. | [open](https://bejewelled-gumdrop-e2e33b.netlify.app/) |
-| **CleanFood Solutions** | Company site and chatbot module for industrial night cleaning, Dutch market. | [open](https://cleanfood-solutions.nl) |
-| **Portfolio** | Longer write-ups. | [open](https://portfolio-emanuele.vercel.app) |
+| **CleanFood Ops** | Operational workflow platform for shift handovers, evidence, signatures and reporting. React + TypeScript + Supabase. | [Open](https://app.cleanfood-solutions.nl/) |
+| **NEXUS Gym** | Training / nutrition product with authentication, cloud sync and PWA-style flows. React + TypeScript + Supabase. | [Open](https://nexus-gym-app.vercel.app/) |
+| **Ganesha** | Job-discovery / semantic-matching showcase using TypeScript, Python, PostgreSQL and vector search. | [Open](https://ganesha-showcase.vercel.app/) |
+| **NEXUS / Olimpo** | Multi-agent architecture: specialist agents, routing, scoped memory, fallback and approval gates. | [Case studies](https://giordanoemanuele.tech/work?lang=en) |
 
-**Shift-handover system** *(in production, client data — walkthrough on request)*
-The work I am proudest of and the one I cannot link. An industrial cleaning company runs its night shifts on it: machine logs, photo evidence, digital signatures, staff roster, multi-site. Live with a paying client.
-The hard part was never the React. It was modelling how a night shift really hands over to the next one — who signs, which machine broke, what photo proves it — and building something a cleaner would actually open at 4am on their phone.
+## How I build
+
+**Core:** TypeScript · JavaScript · React · Python · Node.js · Supabase · PostgreSQL · REST APIs · Webhooks · n8n
+
+**Applied AI:** Claude · OpenAI · AI-assisted coding workflows · agents · multi-agent systems · MCP · RAG / memory · structured outputs
+
+**Delivery:** Git · GitHub · Vercel · Docker · automated testing · iterative deployment
+
+I use AI to move faster through research, prototyping, debugging and iteration, but architecture, verification and what ships remain my responsibility.
+
+## Background
+
+Technical diploma in turning and milling, with CNC and PLC fundamentals, followed by more than 15 years in operational environments across hospitality, production, logistics and team responsibility.
+
+That background shapes how I build software: start from the real workflow, model failure points, reduce friction, then automate.
+
+## Links
+
+- **Website:** https://giordanoemanuele.tech
+- **LinkedIn:** https://www.linkedin.com/in/wolfnexushub
+- **GitHub:** https://github.com/polyglottentacle
+- **Email:** emanuelework2024@gmail.com
 
 ---
 
-## What I work with
-
-**Daily:** TypeScript · React · Node · Supabase / PostgreSQL · Tailwind · Vite
-**Also:** Python · Vitest / Playwright · Capacitor (Android + iOS) · Docker · n8n · Stripe · Telegram Bot API · Anthropic & OpenAI APIs
-**Practices:** row-level-security-first data modelling · end-to-end tests · GitHub Actions · i18n (EN / IT / NL)
-
-On the AI side I wire agents into real workflows — messaging gateways, scheduled briefings, automation pipelines — with hard guardrails on what an agent is allowed to send or spend. An agent that can act needs a written limit before it needs a better prompt.
-
----
-
-## How I work
-
-I keep a written decision log on every project: what was chosen, what was rejected, and the proof it works. Nothing gets called done without evidence.
-
----
-
-## Open to work
-
-Full-stack / AI engineering roles — Flevoland, Amsterdam area, or remote.
-
-📍 Lelystad, NL · [LinkedIn](https://www.linkedin.com/in/e-g-a5482b355/) · [Portfolio](https://portfolio-emanuele.vercel.app)
+**Target roles:** AI-assisted product development · automation · operational software · junior / associate AI engineering · technical product support
