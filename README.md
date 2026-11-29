@@ -1,43 +1,29 @@
-# Emanuele Giordano
+# Emanuele Giordano · Polyglottentacle
 
-**AI-Assisted Product Builder · Automation · Applied AI · Lelystad, Netherlands**
-
-I build practical software around real operational problems. My path started in hands-on operations and production; today I use software, automation and AI to turn workflows into products people can actually open, test and use.
-
-🌍 **Open to remote roles across the EU and hybrid roles in the Netherlands.**
-
-## Live products
-
-| Product | What it proves | Live |
-|---|---|---|
-| **CleanFood Ops** | Operational workflow platform for shift handovers, evidence, signatures and reporting. React + TypeScript + Supabase. | [Open](https://app.cleanfood-solutions.nl/) |
-| **NEXUS Gym** | Training / nutrition product with authentication, cloud sync and PWA-style flows. React + TypeScript + Supabase. | [Open](https://nexus-gym-app.vercel.app/) |
-| **Ganesha** | Job-discovery / semantic-matching showcase using TypeScript, Python, PostgreSQL and vector search. | [Open](https://ganesha-showcase.vercel.app/) |
-| **NEXUS / Olimpo** | Multi-agent architecture: specialist agents, routing, scoped memory, fallback and approval gates. | [Case studies](https://giordanoemanuele.tech/work?lang=en) |
-
-## How I build
-
-**Core:** TypeScript · JavaScript · React · Python · Node.js · Supabase · PostgreSQL · REST APIs · Webhooks · n8n
-
-**Applied AI:** Claude · OpenAI · AI-assisted coding workflows · agents · multi-agent systems · MCP · RAG / memory · structured outputs
-
-**Delivery:** Git · GitHub · Vercel · Docker · automated testing · iterative deployment
-
-I use AI to move faster through research, prototyping, debugging and iteration, but architecture, verification and what ships remain my responsibility.
-
-## Background
-
-Technical diploma in turning and milling, with CNC and PLC fundamentals, followed by more than 15 years in operational environments across hospitality, production, logistics and team responsibility.
-
-That background shapes how I build software: start from the real workflow, model failure points, reduce friction, then automate.
-
-## Links
-
-- **Website:** https://giordanoemanuele.tech
-- **LinkedIn:** https://www.linkedin.com/in/wolfnexushub
-- **GitHub:** https://github.com/polyglottentacle
-- **Email:** emanuelework2024@gmail.com
+**AI Product Builder & Automation Engineer** · Based in Lelystad, Netherlands  
+15+ years of real-world operations, CNC/PLC and systems background — now building practical, security-audited web & mobile products.
 
 ---
 
-**Target roles:** AI-assisted product development · automation · operational software · junior / associate AI engineering · technical product support
+## Live & Active Products
+
+| Product | What it does | Status |
+|---|---|---|
+| **[Cassandra](https://polyglottentacle.github.io/cassandra/)** | 100% client-side WhatsApp chat analytics (IT / EN / NL / ES) — zero server uploads, full privacy | 🟢 **Live** |
+| **ARGO** | Calm, trust-first local community & GPS radar for dog/pet owners (Web PWA, iOS & Android Capacitor, Stripe, Leaflet) | 🚀 **Release Candidate** |
+| **ELENA** | Multilingual table map, daily sheet (*Dagstaat*), QR poster & booking chat for hospitality venues | 🛠️ **Private Beta** |
+
+---
+
+## Core Stack
+
+- **Web & Mobile:** TypeScript, JavaScript, React, Vite, Capacitor (iOS / Android), TailwindCSS, Leaflet
+- **Backend & Data:** Node.js, Express, PostgreSQL, SQLite, Drizzle ORM, Stripe Checkout & Webhooks
+- **AI & Automation:** Python, OpenAI API, n8n, automated TDD & security auditing
+
+---
+
+## Contact
+
+- **Email:** [polyglottentacle@gmail.com](mailto:polyglottentacle@gmail.com)
+- **GitHub:** [github.com/polyglottentacle](https://github.com/polyglottentacle)
