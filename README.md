@@ -10,7 +10,7 @@
 | Product | What it does | Status |
 |---|---|---|
 | **[Cassandra](https://polyglottentacle.github.io/cassandra/)** | 100% client-side WhatsApp chat analytics (IT / EN / NL / ES) — zero server uploads, full privacy | 🟢 **Live** |
-| **ARGO** | Calm, trust-first local community & GPS radar for dog/pet owners (Web PWA, iOS & Android Capacitor, Stripe, Leaflet) | 🚀 **Release Candidate** |
+| **[ARGO](https://argo-dogs-eu.onrender.com)** | Calm, trust-first local community & GPS radar for dog/pet owners (Web PWA, iOS & Android Capacitor, Stripe, Leaflet) | 🟢 **Live** |
 | **ELENA** | Multilingual table map, daily sheet (*Dagstaat*), QR poster & booking chat for hospitality venues | 🛠️ **Private Beta** |
 
 ---
